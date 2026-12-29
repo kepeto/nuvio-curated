@@ -1,6 +1,6 @@
 {
   "name": "Mipu Curated",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "description": "Kurasi Eclipsia + SubIndo + bench fallback hasil audit playback 2026-12-29",
   "author": "mipu",
   "scrapers": [
@@ -374,6 +374,111 @@
       ],
       "disabledPlatforms": [],
       "supportsExternalPlayer": true
+    },
+    {
+      "id": "bingr",
+      "name": "⚡ Bingr Multi-Source",
+      "description": "Multi-source streaming provider for movies, TV shows, and anime aggregated from Bingr endpoints with multi-audio support",
+      "version": "2.1.0",
+      "author": "ModFlix Team",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/flix-dlp/All-in-One-Nuvio/main/providers/bingr.js",
+      "main": "providers/bingr.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://img.icons8.com/color/96/film-reel.png",
+      "contentLanguage": [
+        "en",
+        "ja",
+        "hi",
+        "multi"
+      ]
+    },
+    {
+      "id": "NEONFLIX",
+      "name": "🎬 Neonflix",
+      "description": "Neonflix provider managed by NiakVIO.",
+      "version": "1.0.87",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/main/providers/neonflix--nuvio--589cddf0886a74d1.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/neonflix.webp"
+    },
+    {
+      "id": "nanimeid",
+      "name": "NanimeID",
+      "description": "Anime streaming Sub Indo dari NanimeID",
+      "version": "1.0.0",
+      "author": "N4pxyz",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/N4pxyz/sora/main/src/providers/nanimeid.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
+      ],
+      "logo": "https://raw.githubusercontent.com/N4pxyz/Gambar/main/nanimeid.jpg",
+      "contentLanguage": [
+        "id"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "moviebox-fast",
+      "name": "MovieBox Fast",
+      "description": "Ultra-fast 2-hop English-first plugin (VidRock Astra multi-quality 1080p/720p/360p + Lyra backup in 2 HTTP calls, precomputed AES-256-CTR, ES5 universal for Android/TV/webOS/Tizen/Desktop)",
+      "version": "1.4.1",
+      "author": "Boss17536",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Boss17536/moviebox-nuvio-plugin/main/providers/moviebox-fast.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=vidora.ac&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "nuvio-supers-plugin",
+      "name": "Nuvio Supers Plugin",
+      "description": "Nuvio plugin to fetch wanted movies and TV shows.",
+      "version": "1.11.109",
+      "filename": "https://raw.githubusercontent.com/stefanosiano/Nuvio-supers-plugin-public/main/providers/nuvio-supers-plugin.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true
     }
   ]
 }
