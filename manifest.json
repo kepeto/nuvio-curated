@@ -1,6 +1,6 @@
 {
   "name": "Mipu Curated",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "Kurasi Eclipsia + SubIndo + bench fallback hasil audit playback 2026-12-29",
   "author": "mipu",
   "scrapers": [
@@ -479,6 +479,26 @@
         "tv"
       ],
       "enabled": true
+    },
+    {
+      "id": "onetouchtv",
+      "name": "OneTouchTV",
+      "description": "OneTouchTV movies and shows",
+      "version": "1.1.18",
+      "author": "Infinite Streams",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/rareanimeaddon-blip/Nuvio-plugins/main/providers/onetouchtv19.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
     }
   ]
 }
