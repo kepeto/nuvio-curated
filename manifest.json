@@ -1,7 +1,7 @@
 {
   "name": "Mipu Curated",
-  "version": "1.1.0",
-  "description": "Kurasi Eclipsia + SubIndo hasil audit playback 2026-12-29",
+  "version": "1.2.0",
+  "description": "Kurasi Eclipsia + SubIndo + bench fallback hasil audit playback 2026-12-29",
   "author": "mipu",
   "scrapers": [
     {
@@ -276,6 +276,104 @@
         "en",
         "fr"
       ]
+    },
+    {
+      "id": "fastrion",
+      "name": "Fastrion.",
+      "description": "SweetFox • Up-to 2160p • Mainstream",
+      "version": "1.1.0",
+      "author": "Eclipsia",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://cdn.eclipsia.dpdns.org/providers/fastrion.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8",
+        "mkv"
+      ],
+      "logo": "https://cdn.eclipsia.dpdns.org/fastrion.png",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "321movies",
+      "name": "321Movies",
+      "description": "HLS streams from the VixSrc backend used by 321movies.co.uk, with multi-language subtitles",
+      "version": "1.0.0",
+      "author": "KhooLy",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/KhooLy/nuvio-providers/master/providers/321movies.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en",
+        "ja",
+        "ko",
+        "zh"
+      ],
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "vidrock",
+      "name": "VidRock",
+      "description": "VidRock - 1080p 480p and 360p",
+      "version": "1.0.4",
+      "author": "PlugX",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/kotlinsyd/PlugX/main/providers/vidrock.js",
+      "enabled": true
+    },
+    {
+      "id": "megaplay",
+      "name": "MegaPlay",
+      "description": "Sub",
+      "version": "1.8.1",
+      "author": "izlelan",
+      "supportedTypes": [
+        "series",
+        "tv",
+        "movie"
+      ],
+      "filename": "https://anime-plugin.izlelan.com/providers/megaplay.js",
+      "enabled": true
+    },
+    {
+      "id": "kisskh-khooly",
+      "name": "KissKH",
+      "description": "Asian drama and anime series via KissKH with HLS streams and subtitles",
+      "version": "1.0.0",
+      "author": "KhooLy",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/KhooLy/nuvio-providers/master/providers/kisskh.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "ko",
+        "zh",
+        "ja",
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
     }
   ]
 }
