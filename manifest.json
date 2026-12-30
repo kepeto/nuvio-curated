@@ -1,6 +1,6 @@
 {
   "name": "Kepeto Curated",
-  "version": "1.7.0",
+  "version": "1.8.0",
   "description": "Kurasi Eclipsia + SubIndo + bench fallback + scraper sendiri hasil audit playback 2026-12-29/30",
   "author": "kepeto",
   "scrapers": [
@@ -140,29 +140,6 @@
       ]
     },
     {
-      "id": "pusatfilm",
-      "name": "PusatFilm21",
-      "description": "Film & Series Sub Indo dari PusatFilm21 (KotakAjaib -> SuperPlayer/Abyss MP4 + Soft Sub ID).",
-      "version": "1.1.0",
-      "author": "Nuvio SubIndo",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/Dhimno/nuvio-provider/main/providers/pusatfilm.js",
-      "enabled": true,
-      "hasSettings": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://www.google.com/s2/favicons?domain=pusatfilm21info.com&sz=128",
-      "contentLanguage": [
-        "id"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
       "id": "savefilm",
       "name": "Savefilm21",
       "description": "Film & Series Sub Indo dari Savefilm21 dengan mirror dinamis (Abyss MP4 + Earnvids HLS + Soft Sub ID).",
@@ -231,29 +208,6 @@
       "supportsExternalPlayer": true
     },
     {
-      "id": "purstream",
-      "name": "Purstream",
-      "description": "Films and series in French (VF) / subtitled French (VOSTFR) / multi-language (MULTI) from purstream.art.",
-      "version": "3.0.0",
-      "author": "wooodyhood",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/D3adlyRocket/All-in-One-Nuvio/refs/heads/main/providers/purstream.js",
-      "enabled": true,
-      "hasSettings": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://i.postimg.cc/7L5shxmC/purstream.png",
-      "contentLanguage": [
-        "en",
-        "fr"
-      ]
-    },
-    {
       "id": "fastrion",
       "name": "Fastrion.",
       "description": "SweetFox • Up-to 2160p • Mainstream",
@@ -274,44 +228,6 @@
       "contentLanguage": [
         "en"
       ]
-    },
-    {
-      "id": "321movies",
-      "name": "321Movies",
-      "description": "HLS streams from the VixSrc backend used by 321movies.co.uk, with multi-language subtitles",
-      "version": "1.0.0",
-      "author": "KhooLy",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/KhooLy/nuvio-providers/master/providers/321movies.js",
-      "enabled": true,
-      "hasSettings": false,
-      "formats": [
-        "m3u8"
-      ],
-      "contentLanguage": [
-        "en",
-        "ja",
-        "ko",
-        "zh"
-      ],
-      "disabledPlatforms": [],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "vidrock",
-      "name": "VidRock",
-      "description": "VidRock - 1080p 480p and 360p",
-      "version": "1.0.4",
-      "author": "PlugX",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/kotlinsyd/PlugX/main/providers/vidrock.js",
-      "enabled": true
     },
     {
       "id": "megaplay",
@@ -350,57 +266,6 @@
       ],
       "disabledPlatforms": [],
       "supportsExternalPlayer": true
-    },
-    {
-      "id": "bingr",
-      "name": "⚡ Bingr Multi-Source",
-      "description": "Multi-source streaming provider for movies, TV shows, and anime aggregated from Bingr endpoints with multi-audio support",
-      "version": "2.1.0",
-      "author": "ModFlix Team",
-      "supportedTypes": [
-        "movie",
-        "tv",
-        "anime"
-      ],
-      "filename": "https://raw.githubusercontent.com/flix-dlp/All-in-One-Nuvio/main/providers/bingr.js",
-      "main": "providers/bingr.js",
-      "enabled": true,
-      "hasSettings": false,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "https://img.icons8.com/color/96/film-reel.png",
-      "contentLanguage": [
-        "en",
-        "ja",
-        "hi",
-        "multi"
-      ]
-    },
-    {
-      "id": "NEONFLIX",
-      "name": "🎬 Neonflix",
-      "description": "Neonflix provider managed by NiakVIO.",
-      "version": "1.0.87",
-      "author": "NiakVIO",
-      "supportedTypes": [
-        "movie",
-        "tv",
-        "anime"
-      ],
-      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/main/providers/neonflix--nuvio--589cddf0886a74d1.js",
-      "enabled": true,
-      "hasSettings": false,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "contentLanguage": [
-        "en"
-      ],
-      "disabledPlatforms": [],
-      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/neonflix.webp"
     },
     {
       "id": "nanimeid",
