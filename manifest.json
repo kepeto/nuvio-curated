@@ -1,8 +1,8 @@
 {
-  "name": "Mipu Curated",
-  "version": "1.5.0",
-  "description": "Kurasi Eclipsia + SubIndo + bench fallback hasil audit playback 2026-12-29/30",
-  "author": "mipu",
+  "name": "Kepeto Curated",
+  "version": "1.6.0",
+  "description": "Kurasi Eclipsia + SubIndo + bench fallback + scraper sendiri hasil audit playback 2026-12-29/30",
+  "author": "kepeto",
   "scrapers": [
     {
       "id": "evyrith",
@@ -567,6 +567,30 @@
       "contentLanguage": [
         "en",
         "fr"
+      ]
+    },
+    {
+      "id": "movienerds",
+      "name": "MovieNerds",
+      "description": "Scraper sendiri dari feed EasyPlay: API TMDB, CDN langsung, audio original, tanpa subtitle bawaan",
+      "version": "1.0.0",
+      "author": "kepeto",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/kepeto/nuvio-curated/main/providers/movienerds.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en",
+        "ja",
+        "ko",
+        "zh"
       ]
     }
   ]
