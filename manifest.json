@@ -1,7 +1,7 @@
 {
   "name": "Mipu Curated",
-  "version": "1.4.0",
-  "description": "Kurasi Eclipsia + SubIndo + bench fallback hasil audit playback 2026-12-29",
+  "version": "1.5.0",
+  "description": "Kurasi Eclipsia + SubIndo + bench fallback hasil audit playback 2026-12-29/30",
   "author": "mipu",
   "scrapers": [
     {
@@ -93,30 +93,6 @@
         "hi",
         "bn"
       ]
-    },
-    {
-      "id": "solunix",
-      "name": "Solunix.",
-      "description": "VegaMovies (HC & VC) • Up-to 2160p • Mainstream",
-      "version": "1.4.0",
-      "author": "Eclipsia",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://cdn.eclipsia.dpdns.org/providers/solunix.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8",
-        "mkv"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "en",
-        "hi"
-      ],
-      "hasSettings": true
     },
     {
       "id": "sylphera",
@@ -498,6 +474,99 @@
       "logo": "",
       "contentLanguage": [
         "en"
+      ]
+    },
+    {
+      "id": "kryxalia",
+      "name": "Kryxalia.",
+      "description": "Vidly • Up-to 2160p • Mainstream • Regional",
+      "version": "1.5.0",
+      "author": "Eclipsia",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "https://cdn.eclipsia.dpdns.org/providers/kryxalia.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "lenyr",
+      "name": "Lenyr.",
+      "description": "AniZone • Multi Dub • Anime",
+      "version": "2.1.0",
+      "author": "Eclipsia",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://cdn.eclipsia.dpdns.org/providers/lenyr.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://cdn.eclipsia.dpdns.org/lenyr.png",
+      "contentLanguage": [
+        "en",
+        "jp"
+      ]
+    },
+    {
+      "id": "phraxis",
+      "name": "Phraxis.",
+      "description": "Play4u • 1080p • Mainstream",
+      "version": "1.1.0",
+      "author": "Eclipsia",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://cdn.eclipsia.dpdns.org/providers/phraxis.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8",
+        "mkv"
+      ],
+      "logo": "https://cdn.eclipsia.dpdns.org/phraxis.png",
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te",
+        "ml",
+        "kn"
+      ],
+      "disabledPlatforms": [
+        "ios"
+      ]
+    },
+    {
+      "id": "wrenok",
+      "name": "Wrenok.",
+      "description": "Purstream • French & English",
+      "version": "1.1.0",
+      "author": "Eclipsia",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://cdn.eclipsia.dpdns.org/providers/wrenok.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://cdn.eclipsia.dpdns.org/wrenok.png",
+      "contentLanguage": [
+        "en",
+        "fr"
       ]
     }
   ]
