@@ -1,6 +1,6 @@
 {
   "name": "Kepeto Curated",
-  "version": "1.9.0",
+  "version": "1.9.1",
   "description": "Kurasi Eclipsia + SubIndo + bench fallback + scraper sendiri hasil audit playback 2026-12-29/30",
   "author": "kepeto",
   "scrapers": [
@@ -515,7 +515,7 @@
         "movie",
         "tv"
       ],
-      "filename": "https://izlelan.com/providers/imu.js",
+      "filename": "https://izlelan.com/providers/r/1.14.678/imu.js",
       "enabled": true,
       "formats": [
         "m3u8"
