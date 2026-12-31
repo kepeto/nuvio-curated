@@ -1,6 +1,6 @@
 {
   "name": "Kepeto Curated",
-  "version": "1.8.0",
+  "version": "1.9.0",
   "description": "Kurasi Eclipsia + SubIndo + bench fallback + scraper sendiri hasil audit playback 2026-12-29/30",
   "author": "kepeto",
   "scrapers": [
@@ -140,23 +140,23 @@
       ]
     },
     {
-      "id": "savefilm",
-      "name": "Savefilm21",
-      "description": "Film & Series Sub Indo dari Savefilm21 dengan mirror dinamis (Abyss MP4 + Earnvids HLS + Soft Sub ID).",
+      "id": "lk21",
+      "name": "LK21 & NontonDrama",
+      "description": "Film & Series Barat/Asia Sub Indo dari LK21 & NontonDrama (PlayCDN HLS + HydraX/Abyss MP4 + Soft Sub ID).",
       "version": "1.0.0",
       "author": "Nuvio SubIndo",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://raw.githubusercontent.com/Dhimno/nuvio-provider/main/providers/savefilm.js",
+      "filename": "https://raw.githubusercontent.com/Dhimno/nuvio-provider/main/providers/lk21.js",
       "enabled": true,
       "hasSettings": true,
       "formats": [
-        "mp4",
-        "m3u8"
+        "m3u8",
+        "mp4"
       ],
-      "logo": "https://www.google.com/s2/favicons?domain=savefilm21info.com&sz=128",
+      "logo": "https://www.google.com/s2/favicons?domain=lk21official.cc&sz=128",
       "contentLanguage": [
         "id"
       ],
@@ -435,6 +435,53 @@
       ]
     },
     {
+      "id": "esvyl",
+      "name": "Esvyl.",
+      "description": "VidBolt • Up-to 2160p • Mainstream • Anime",
+      "version": "1.1.0",
+      "author": "Eclipsia",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://cdn.eclipsia.dpdns.org/providers/esvyl.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "quinox",
+      "name": "Quinox.",
+      "description": "VidNest • 1080p • Mainstream • Anime",
+      "version": "1.1.0",
+      "author": "Eclipsia",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://cdn.eclipsia.dpdns.org/providers/quinox.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en",
+        "hi",
+        "es",
+        "ja",
+        "ta",
+        "te"
+      ]
+    },
+    {
       "id": "movienerds",
       "name": "MovieNerds",
       "description": "Scraper sendiri dari feed EasyPlay: API TMDB, CDN langsung, audio original, tanpa subtitle bawaan",
@@ -478,6 +525,99 @@
         "en",
         "ko",
         "tr"
+      ]
+    },
+    {
+      "id": "movy",
+      "name": "Movy",
+      "description": "Movy direct HLS streams up to 2160p with subtitles (movie + TV)",
+      "version": "1.0.4",
+      "author": "Anh Pham",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/kotlinsyd/PlugX/main/providers/movy.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "cinegram",
+      "name": "Cinegram",
+      "description": "Cinegram provider managed by NiakVIO.",
+      "version": "1.0.86",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/main/providers/cinegram--nuvio--f76d8f140669850d.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/cinegram.webp"
+    },
+    {
+      "id": "rivestream",
+      "name": "RiveStream",
+      "description": "Multi-server aggregator delivering adaptive HLS playback and direct MP4 streams/downloads with Multi-Audio and VTT subtitles",
+      "version": "2.1.0",
+      "author": "ModFlix Team",
+      "supportedTypes": [
+        "movie",
+        "tv",
+        "anime"
+      ],
+      "filename": "https://raw.githubusercontent.com/flix-dlp/All-in-One-Nuvio/main/providers/rivestream.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.rivestream.app/favicon.ico",
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te",
+        "ja",
+        "es",
+        "fr",
+        "multi"
+      ]
+    },
+    {
+      "id": "netmirror",
+      "name": "NetMirror",
+      "description": "NetMirror movies and shows",
+      "version": "1.4.0",
+      "author": "Infinite Streams",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/rareanimeaddon-blip/Nuvio-plugins/main/providers/netmirror30.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
       ]
     }
   ]
