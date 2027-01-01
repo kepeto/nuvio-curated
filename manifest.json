@@ -1,6 +1,6 @@
 {
   "name": "Kepeto Curated",
-  "version": "1.11.0",
+  "version": "1.12.0",
   "description": "Kurasi hasil audit playback; provider diurutkan dari terbaik dengan awalan nomor peringkat pada nama tampil (aplikasi mengurutkan alfabetis)",
   "author": "kepeto",
   "scrapers": [
@@ -25,40 +25,15 @@
       ]
     },
     {
-      "id": "movienerds",
-      "name": "02 MovieNerds",
-      "description": "Scraper sendiri dari feed EasyPlay: API TMDB, CDN langsung, label bitrate dari playlist HLS, audio original, tanpa subtitle bawaan",
-      "version": "1.2.0",
-      "author": "kepeto",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/kepeto/nuvio-curated/main/providers/movienerds.js",
-      "enabled": true,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "en",
-        "ja",
-        "ko",
-        "zh"
-      ]
-    },
-    {
-      "id": "fendrix",
-      "name": "03 Fendrix.",
-      "description": "Cinejoy • Up-to 2160p • Mainstream",
-      "version": "1.6.0",
+      "id": "kryxalia",
+      "name": "02 Kryxalia.",
+      "description": "Vidly • Up-to 2160p • Mainstream • Regional",
+      "version": "1.5.0",
       "author": "Eclipsia",
       "supportedTypes": [
-        "movie",
-        "tv"
+        "movie"
       ],
-      "filename": "https://cdn.eclipsia.dpdns.org/providers/fendrix.js",
+      "filename": "https://cdn.eclipsia.dpdns.org/providers/kryxalia.js",
       "enabled": true,
       "formats": [
         "m3u8"
@@ -69,8 +44,52 @@
       ]
     },
     {
+      "id": "cinegram",
+      "name": "03 Cinegram",
+      "description": "Cinegram provider managed by NiakVIO.",
+      "version": "1.0.87",
+      "author": "NiakVIO",
+      "supportedTypes": [
+        "movie"
+      ],
+      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/main/providers/cinegram--nuvio--0c1c815a48f97cb1.js",
+      "enabled": true,
+      "hasSettings": false,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "contentLanguage": [
+        "en"
+      ],
+      "disabledPlatforms": [],
+      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/cinegram.webp"
+    },
+    {
+      "id": "fastrion",
+      "name": "04 Fastrion.",
+      "description": "SweetFox • Up-to 2160p • Mainstream",
+      "version": "1.1.0",
+      "author": "Eclipsia",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://cdn.eclipsia.dpdns.org/providers/fastrion.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8",
+        "mkv"
+      ],
+      "logo": "https://cdn.eclipsia.dpdns.org/fastrion.png",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
       "id": "esvyl",
-      "name": "04 Esvyl.",
+      "name": "05 Esvyl.",
       "description": "VidBolt • Up-to 2160p • Mainstream • Anime",
       "version": "1.1.0",
       "author": "Eclipsia",
@@ -90,30 +109,62 @@
       ]
     },
     {
-      "id": "cinegram",
-      "name": "05 Cinegram",
-      "description": "Cinegram provider managed by NiakVIO.",
-      "version": "1.0.86",
-      "author": "NiakVIO",
+      "id": "fendrix",
+      "name": "06 Fendrix.",
+      "description": "Cinejoy • Up-to 2160p • Mainstream",
+      "version": "1.6.0",
+      "author": "Eclipsia",
       "supportedTypes": [
-        "movie"
+        "movie",
+        "tv"
       ],
-      "filename": "https://raw.githubusercontent.com/niakw/NiakVIO/main/providers/cinegram--nuvio--f76d8f140669850d.js",
+      "filename": "https://cdn.eclipsia.dpdns.org/providers/fendrix.js",
       "enabled": true,
-      "hasSettings": false,
       "formats": [
-        "mp4",
         "m3u8"
       ],
+      "logo": "",
       "contentLanguage": [
         "en"
+      ]
+    },
+    {
+      "id": "nuvio-supers-plugin",
+      "name": "07 Nuvio Supers Plugin",
+      "description": "Nuvio plugin to fetch wanted movies and TV shows.",
+      "version": "1.11.109",
+      "filename": "https://raw.githubusercontent.com/stefanosiano/Nuvio-supers-plugin-public/main/providers/nuvio-supers-plugin.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
       ],
-      "disabledPlatforms": [],
-      "logo": "https://raw.githubusercontent.com/niakw/NiakVIO/main/assets/providers/96x96/cinegram.webp"
+      "enabled": true
+    },
+    {
+      "id": "sylphera",
+      "name": "08 Sylphera.",
+      "description": "Cno • Up-to 2160p • Mainstream",
+      "version": "1.3.0",
+      "author": "Eclipsia",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://cdn.eclipsia.dpdns.org/providers/sylphera.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
     },
     {
       "id": "quinox",
-      "name": "06 Quinox.",
+      "name": "09 Quinox.",
       "description": "VidNest • 1080p • Mainstream • Anime",
       "version": "1.1.0",
       "author": "Eclipsia",
@@ -138,8 +189,53 @@
       ]
     },
     {
+      "id": "evyrith",
+      "name": "10 Evyrith.",
+      "description": "Vidrock • Up-to 2160p • Mainstream",
+      "version": "1.1.0",
+      "author": "Eclipsia",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://cdn.eclipsia.dpdns.org/providers/evyrith.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "movienerds",
+      "name": "11 MovieNerds",
+      "description": "Scraper sendiri dari feed EasyPlay: API TMDB, CDN langsung, label bitrate dari playlist HLS, audio original, tanpa subtitle bawaan",
+      "version": "1.2.0",
+      "author": "kepeto",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/kepeto/nuvio-curated/main/providers/movienerds.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en",
+        "ja",
+        "ko",
+        "zh"
+      ]
+    },
+    {
       "id": "rivestream",
-      "name": "07 RiveStream",
+      "name": "12 RiveStream",
       "description": "Multi-server aggregator delivering adaptive HLS playback and direct MP4 streams/downloads with Multi-Audio and VTT subtitles",
       "version": "2.1.0",
       "author": "ModFlix Team",
@@ -168,27 +264,8 @@
       ]
     },
     {
-      "id": "kryxalia",
-      "name": "08 Kryxalia.",
-      "description": "Vidly • Up-to 2160p • Mainstream • Regional",
-      "version": "1.5.0",
-      "author": "Eclipsia",
-      "supportedTypes": [
-        "movie"
-      ],
-      "filename": "https://cdn.eclipsia.dpdns.org/providers/kryxalia.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
       "id": "onetouchtv",
-      "name": "09 OneTouchTV",
+      "name": "13 OneTouchTV",
       "description": "OneTouchTV movies and shows",
       "version": "1.1.18",
       "author": "Infinite Streams",
@@ -207,105 +284,8 @@
       ]
     },
     {
-      "id": "fastrion",
-      "name": "10 Fastrion.",
-      "description": "SweetFox • Up-to 2160p • Mainstream",
-      "version": "1.1.0",
-      "author": "Eclipsia",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://cdn.eclipsia.dpdns.org/providers/fastrion.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8",
-        "mkv"
-      ],
-      "logo": "https://cdn.eclipsia.dpdns.org/fastrion.png",
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "netmirror",
-      "name": "11 NetMirror",
-      "description": "NetMirror movies and shows",
-      "version": "1.4.0",
-      "author": "Infinite Streams",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/rareanimeaddon-blip/Nuvio-plugins/main/providers/netmirror30.js",
-      "enabled": true,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "evyrith",
-      "name": "12 Evyrith.",
-      "description": "Vidrock • Up-to 2160p • Mainstream",
-      "version": "1.1.0",
-      "author": "Eclipsia",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://cdn.eclipsia.dpdns.org/providers/evyrith.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "nuvio-supers-plugin",
-      "name": "13 Nuvio Supers Plugin",
-      "description": "Nuvio plugin to fetch wanted movies and TV shows.",
-      "version": "1.11.109",
-      "filename": "https://raw.githubusercontent.com/stefanosiano/Nuvio-supers-plugin-public/main/providers/nuvio-supers-plugin.js",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "enabled": true
-    },
-    {
-      "id": "moviebox-fast",
-      "name": "14 MovieBox Fast",
-      "description": "Ultra-fast 2-hop English-first plugin (VidRock Astra multi-quality 1080p/720p/360p + Lyra backup in 2 HTTP calls, precomputed AES-256-CTR, ES5 universal for Android/TV/webOS/Tizen/Desktop)",
-      "version": "1.4.1",
-      "author": "Boss17536",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/Boss17536/moviebox-nuvio-plugin/main/providers/moviebox-fast.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://www.google.com/s2/favicons?domain=vidora.ac&sz=128",
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
       "id": "kisskh-khooly",
-      "name": "15 KissKH",
+      "name": "14 KissKH",
       "description": "Asian drama and anime series via KissKH with HLS streams and subtitles",
       "version": "1.0.0",
       "author": "KhooLy",
@@ -328,188 +308,8 @@
       "supportsExternalPlayer": true
     },
     {
-      "id": "sylphera",
-      "name": "16 Sylphera.",
-      "description": "Cno • Up-to 2160p • Mainstream",
-      "version": "1.3.0",
-      "author": "Eclipsia",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://cdn.eclipsia.dpdns.org/providers/sylphera.js",
-      "enabled": true,
-      "formats": [
-        "m3u8",
-        "mp4",
-        "mkv"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "en"
-      ]
-    },
-    {
-      "id": "imu",
-      "name": "17 Imu",
-      "description": "Film • Dizi (izlelan main; fallback Barat/Korea 1080p audio original, bitrate rendah)",
-      "version": "1.14.678",
-      "author": "izlelan",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://izlelan.com/providers/r/1.14.678/imu.js",
-      "enabled": true,
-      "formats": [
-        "m3u8"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "en",
-        "ko",
-        "tr"
-      ]
-    },
-    {
-      "id": "lk21",
-      "name": "18 LK21 & NontonDrama",
-      "description": "Film & Series Barat/Asia Sub Indo dari LK21 & NontonDrama (PlayCDN HLS + HydraX/Abyss MP4 + Soft Sub ID).",
-      "version": "1.0.0",
-      "author": "Nuvio SubIndo",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/Dhimno/nuvio-provider/main/providers/lk21.js",
-      "enabled": true,
-      "hasSettings": true,
-      "formats": [
-        "m3u8",
-        "mp4"
-      ],
-      "logo": "https://www.google.com/s2/favicons?domain=lk21official.cc&sz=128",
-      "contentLanguage": [
-        "id"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "dutamovie",
-      "name": "19 DutaMovie21",
-      "description": "Film & Series Barat/Asia Sub Indo dari DutaMovie21 dengan mirror dinamis (Abyss MP4 + Earnvids HLS + Soft Sub ID).",
-      "version": "2.1.7",
-      "author": "Nuvio SubIndo",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/streamcraftlabs/indosub-nuvio-plugin/main/providers/dutamovie.js",
-      "enabled": true,
-      "hasSettings": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://www.google.com/s2/favicons?domain=itoshii-movie.com&sz=128",
-      "contentLanguage": [
-        "id"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "blurayufr",
-      "name": "20 BlurayUFR",
-      "description": "Film & Series BluRay/WEB-DL kualitas tinggi Sub Indo dari BlurayUFR (Abyss MP4 + Soft Sub ID).",
-      "version": "2.1.7",
-      "author": "Nuvio SubIndo",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/streamcraftlabs/indosub-nuvio-plugin/main/providers/blurayufr.js",
-      "enabled": true,
-      "hasSettings": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://www.google.com/s2/favicons?domain=blurayufr.site&sz=128",
-      "contentLanguage": [
-        "id"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "nanimeid",
-      "name": "21 NanimeID",
-      "description": "Anime streaming Sub Indo dari NanimeID",
-      "version": "1.0.0",
-      "author": "N4pxyz",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/N4pxyz/sora/main/src/providers/nanimeid.js",
-      "enabled": true,
-      "formats": [
-        "mp4"
-      ],
-      "logo": "https://raw.githubusercontent.com/N4pxyz/Gambar/main/nanimeid.jpg",
-      "contentLanguage": [
-        "id"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "animesail",
-      "name": "22 AnimeSail",
-      "description": "Arsip Anime TV & Movie Sub Indo lengkap dari AnimeSail (MP4Upload, Abyss, KrakenFiles — termasuk Naruto, Naruto Shippuden 1-500, Detective Conan 1-1224).",
-      "version": "1.0.0",
-      "author": "Nuvio SubIndo",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://raw.githubusercontent.com/Dhimno/nuvio-provider/main/providers/animesail.js",
-      "enabled": true,
-      "hasSettings": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://www.google.com/s2/favicons?domain=anisail.com&sz=128",
-      "contentLanguage": [
-        "id"
-      ],
-      "supportsExternalPlayer": true
-    },
-    {
-      "id": "vitrix",
-      "name": "23 Vitrix.",
-      "description": "AniLight • Sub/Dub • Anime",
-      "version": "1.1.0",
-      "author": "Eclipsia",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://cdn.eclipsia.dpdns.org/providers/vitrix.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8",
-        "mkv"
-      ],
-      "logo": "",
-      "contentLanguage": [
-        "en",
-        "jp"
-      ]
-    },
-    {
       "id": "phraxis",
-      "name": "24 Phraxis.",
+      "name": "15 Phraxis.",
       "description": "Play4u • 1080p • Mainstream",
       "version": "1.1.0",
       "author": "Eclipsia",
@@ -538,6 +338,205 @@
       ]
     },
     {
+      "id": "moviebox-fast",
+      "name": "16 MovieBox Fast",
+      "description": "Ultra-fast 2-hop English-first plugin (VidRock Astra multi-quality 1080p/720p/360p + Lyra backup in 2 HTTP calls, precomputed AES-256-CTR, ES5 universal for Android/TV/webOS/Tizen/Desktop)",
+      "version": "1.4.1",
+      "author": "Boss17536",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Boss17536/moviebox-nuvio-plugin/main/providers/moviebox-fast.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=vidora.ac&sz=128",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "imu",
+      "name": "17 Imu",
+      "description": "Film • Dizi (izlelan main; fallback Barat/Korea 1080p audio original, bitrate rendah)",
+      "version": "1.14.679",
+      "author": "izlelan",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://izlelan.com/providers/r/1.14.679/imu.js",
+      "enabled": true,
+      "formats": [
+        "m3u8"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en",
+        "ko",
+        "tr"
+      ]
+    },
+    {
+      "id": "nanimeid",
+      "name": "18 NanimeID",
+      "description": "Anime streaming Sub Indo dari NanimeID",
+      "version": "1.0.0",
+      "author": "N4pxyz",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/N4pxyz/sora/main/src/providers/nanimeid.js",
+      "enabled": true,
+      "formats": [
+        "mp4"
+      ],
+      "logo": "https://raw.githubusercontent.com/N4pxyz/Gambar/main/nanimeid.jpg",
+      "contentLanguage": [
+        "id"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "wrenok",
+      "name": "19 Wrenok.",
+      "description": "Purstream • French & English",
+      "version": "1.1.0",
+      "author": "Eclipsia",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://cdn.eclipsia.dpdns.org/providers/wrenok.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://cdn.eclipsia.dpdns.org/wrenok.png",
+      "contentLanguage": [
+        "en",
+        "fr"
+      ]
+    },
+    {
+      "id": "vitrix",
+      "name": "20 Vitrix.",
+      "description": "AniLight • Sub/Dub • Anime",
+      "version": "1.1.0",
+      "author": "Eclipsia",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://cdn.eclipsia.dpdns.org/providers/vitrix.js",
+      "enabled": true,
+      "formats": [
+        "mp4",
+        "m3u8",
+        "mkv"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en",
+        "jp"
+      ]
+    },
+    {
+      "id": "netmirror",
+      "name": "21 NetMirror",
+      "description": "NetMirror movies and shows",
+      "version": "1.4.0",
+      "author": "Infinite Streams",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/rareanimeaddon-blip/Nuvio-plugins/main/providers/netmirror30.js",
+      "enabled": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "",
+      "contentLanguage": [
+        "en"
+      ]
+    },
+    {
+      "id": "animesail",
+      "name": "22 AnimeSail",
+      "description": "Arsip Anime TV & Movie Sub Indo lengkap dari AnimeSail (MP4Upload, Abyss, KrakenFiles — termasuk Naruto, Naruto Shippuden 1-500, Detective Conan 1-1224).",
+      "version": "1.0.0",
+      "author": "Nuvio SubIndo",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Dhimno/nuvio-provider/main/providers/animesail.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=anisail.com&sz=128",
+      "contentLanguage": [
+        "id"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "lk21",
+      "name": "23 LK21 & NontonDrama",
+      "description": "Film & Series Barat/Asia Sub Indo dari LK21 & NontonDrama (PlayCDN HLS + HydraX/Abyss MP4 + Soft Sub ID).",
+      "version": "1.0.0",
+      "author": "Nuvio SubIndo",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/Dhimno/nuvio-provider/main/providers/lk21.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=lk21official.cc&sz=128",
+      "contentLanguage": [
+        "id"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "blurayufr",
+      "name": "24 BlurayUFR",
+      "description": "Film & Series BluRay/WEB-DL kualitas tinggi Sub Indo dari BlurayUFR (Abyss MP4 + Soft Sub ID).",
+      "version": "2.1.7",
+      "author": "Nuvio SubIndo",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/streamcraftlabs/indosub-nuvio-plugin/main/providers/blurayufr.js",
+      "enabled": true,
+      "hasSettings": true,
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "logo": "https://www.google.com/s2/favicons?domain=blurayufr.site&sz=128",
+      "contentLanguage": [
+        "id"
+      ],
+      "supportsExternalPlayer": true
+    },
+    {
       "id": "karnis",
       "name": "25 Karnis.",
       "description": "Castle • 1080p • Mainstream • Regional",
@@ -563,26 +562,27 @@
       ]
     },
     {
-      "id": "wrenok",
-      "name": "26 Wrenok.",
-      "description": "Purstream • French & English",
-      "version": "1.1.0",
-      "author": "Eclipsia",
+      "id": "pusatfilm-indosub",
+      "name": "26 PusatFilm21",
+      "description": "Film & Series Sub Indo dari PusatFilm21 (KotakAjaib -> HydraX/Abyss MP4 + Soft Sub ID).",
+      "version": "2.1.7",
+      "author": "Nuvio SubIndo",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://cdn.eclipsia.dpdns.org/providers/wrenok.js",
+      "filename": "https://raw.githubusercontent.com/streamcraftlabs/indosub-nuvio-plugin/main/providers/pusatfilm.js",
       "enabled": true,
+      "hasSettings": true,
       "formats": [
-        "m3u8",
-        "mp4"
+        "mp4",
+        "m3u8"
       ],
-      "logo": "https://cdn.eclipsia.dpdns.org/wrenok.png",
+      "logo": "https://www.google.com/s2/favicons?domain=pusatfilm21info.com&sz=128",
       "contentLanguage": [
-        "en",
-        "fr"
-      ]
+        "id"
+      ],
+      "supportsExternalPlayer": true
     },
     {
       "id": "megaplay",
@@ -645,53 +645,31 @@
       ]
     },
     {
-      "id": "pusatfilm-indosub",
-      "name": "30 PusatFilm21",
-      "description": "Film & Series Sub Indo dari PusatFilm21 (KotakAjaib -> HydraX/Abyss MP4 + Soft Sub ID).",
+      "id": "dutamovie",
+      "name": "30 DutaMovie21",
+      "description": "Film & Series Barat/Asia Sub Indo dari DutaMovie21 dengan mirror dinamis (Abyss MP4 + Earnvids HLS + Soft Sub ID).",
       "version": "2.1.7",
       "author": "Nuvio SubIndo",
       "supportedTypes": [
         "movie",
         "tv"
       ],
-      "filename": "https://raw.githubusercontent.com/streamcraftlabs/indosub-nuvio-plugin/main/providers/pusatfilm.js",
+      "filename": "https://raw.githubusercontent.com/streamcraftlabs/indosub-nuvio-plugin/main/providers/dutamovie.js",
       "enabled": true,
       "hasSettings": true,
       "formats": [
         "mp4",
         "m3u8"
       ],
-      "logo": "https://www.google.com/s2/favicons?domain=pusatfilm21info.com&sz=128",
+      "logo": "https://www.google.com/s2/favicons?domain=itoshii-movie.com&sz=128",
       "contentLanguage": [
         "id"
       ],
       "supportsExternalPlayer": true
     },
     {
-      "id": "lenyr",
-      "name": "31 Lenyr.",
-      "description": "AniZone • Multi Dub • Anime",
-      "version": "2.1.0",
-      "author": "Eclipsia",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "filename": "https://cdn.eclipsia.dpdns.org/providers/lenyr.js",
-      "enabled": true,
-      "formats": [
-        "mp4",
-        "m3u8"
-      ],
-      "logo": "https://cdn.eclipsia.dpdns.org/lenyr.png",
-      "contentLanguage": [
-        "en",
-        "jp"
-      ]
-    },
-    {
       "id": "idlix-indosub",
-      "name": "32 IDLIX",
+      "name": "31 IDLIX",
       "description": "Film & Series Sub Indo dari IDLIX dengan mirror dinamis (Majorplay HLS + Soft Sub ID).",
       "version": "2.1.7",
       "author": "Nuvio SubIndo",
