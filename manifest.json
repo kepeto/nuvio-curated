@@ -1,6 +1,6 @@
 {
   "name": "Kepeto Curated",
-  "version": "1.14.0",
+  "version": "1.15.0",
   "description": "Kurasi hasil audit playback; provider diurutkan dari terbaik dengan awalan nomor peringkat pada nama tampil (aplikasi mengurutkan alfabetis)",
   "author": "kepeto",
   "scrapers": [
@@ -342,8 +342,30 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "dramaid",
+      "name": "17 DramaId",
+      "description": "Indonesian drama provider",
+      "version": "0.1.0",
+      "author": "mipu",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/kepeto/nuvio-plugins/main/providers/dramaid.js",
+      "enabled": true,
+      "contentLanguage": [
+        "id"
+      ],
+      "formats": [
+        "mp4"
+      ],
+      "hasSettings": false,
+      "supportsExternalPlayer": true,
+      "limited": true,
+      "disabledPlatforms": []
+    },
+    {
       "id": "nanimeid",
-      "name": "17 NanimeID",
+      "name": "18 NanimeID",
       "description": "Anime streaming Sub Indo dari NanimeID",
       "version": "1.0.0",
       "author": "N4pxyz",
@@ -364,7 +386,7 @@
     },
     {
       "id": "moviebox-fast",
-      "name": "18 MovieBox Fast",
+      "name": "19 MovieBox Fast",
       "description": "Ultra-fast 2-hop English-first plugin (VidRock Astra multi-quality 1080p/720p/360p + Lyra backup in 2 HTTP calls, precomputed AES-256-CTR, ES5 universal for Android/TV/webOS/Tizen/Desktop)",
       "version": "1.4.2",
       "author": "Boss17536",
@@ -385,7 +407,7 @@
     },
     {
       "id": "imu",
-      "name": "19 Imu",
+      "name": "20 Imu",
       "description": "Film • Dizi (izlelan main; fallback Barat/Korea 1080p audio original, bitrate rendah)",
       "version": "1.14.683",
       "author": "izlelan",
@@ -407,7 +429,7 @@
     },
     {
       "id": "phraxis",
-      "name": "20 Phraxis.",
+      "name": "21 Phraxis.",
       "description": "Play4u • 1080p • Mainstream",
       "version": "1.1.0",
       "author": "Eclipsia",
@@ -437,7 +459,7 @@
     },
     {
       "id": "vitrix",
-      "name": "21 Vitrix.",
+      "name": "22 Vitrix.",
       "description": "AniLight • Sub/Dub • Anime",
       "version": "1.1.0",
       "author": "Eclipsia",
@@ -460,7 +482,7 @@
     },
     {
       "id": "wrenok",
-      "name": "22 Wrenok.",
+      "name": "23 Wrenok.",
       "description": "Purstream • French & English",
       "version": "1.1.0",
       "author": "Eclipsia",
@@ -482,7 +504,7 @@
     },
     {
       "id": "animesail",
-      "name": "23 AnimeSail",
+      "name": "24 AnimeSail",
       "description": "Arsip Anime TV & Movie Sub Indo lengkap dari AnimeSail (MP4Upload, Abyss, KrakenFiles — termasuk Naruto, Naruto Shippuden 1-500, Detective Conan 1-1224).",
       "version": "1.0.0",
       "author": "Nuvio SubIndo",
@@ -505,7 +527,7 @@
     },
     {
       "id": "lk21",
-      "name": "24 LK21 & NontonDrama",
+      "name": "25 LK21 & NontonDrama",
       "description": "Film & Series Barat/Asia Sub Indo dari LK21 & NontonDrama (PlayCDN HLS + HydraX/Abyss MP4 + Soft Sub ID).",
       "version": "1.0.0",
       "author": "Nuvio SubIndo",
@@ -527,8 +549,31 @@
       "supportsExternalPlayer": true
     },
     {
+      "id": "cgvindo",
+      "name": "26 CGVindo",
+      "description": "Indonesian movie provider",
+      "version": "0.1.0",
+      "author": "mipu",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "https://raw.githubusercontent.com/kepeto/nuvio-plugins/main/providers/cgvindo.js",
+      "enabled": true,
+      "contentLanguage": [
+        "id"
+      ],
+      "formats": [
+        "hls"
+      ],
+      "hasSettings": false,
+      "supportsExternalPlayer": true,
+      "limited": true,
+      "disabledPlatforms": []
+    },
+    {
       "id": "pusatfilm-indosub",
-      "name": "25 PusatFilm21",
+      "name": "27 PusatFilm21",
       "description": "Film & Series Sub Indo dari PusatFilm21 (KotakAjaib -> HydraX/Abyss MP4 + Soft Sub ID).",
       "version": "2.1.8",
       "author": "Nuvio SubIndo",
@@ -551,7 +596,7 @@
     },
     {
       "id": "blurayufr",
-      "name": "26 BlurayUFR",
+      "name": "28 BlurayUFR",
       "description": "Film & Series BluRay/WEB-DL kualitas tinggi Sub Indo dari BlurayUFR (Abyss MP4 + Soft Sub ID).",
       "version": "2.1.8",
       "author": "Nuvio SubIndo",
@@ -574,7 +619,7 @@
     },
     {
       "id": "dutamovie",
-      "name": "27 DutaMovie21",
+      "name": "29 DutaMovie21",
       "description": "Film & Series Barat/Asia Sub Indo dari DutaMovie21 dengan mirror dinamis (Abyss MP4 + Earnvids HLS + Soft Sub ID).",
       "version": "2.1.8",
       "author": "Nuvio SubIndo",
@@ -597,7 +642,7 @@
     },
     {
       "id": "otakudesu",
-      "name": "28 Otakudesu",
+      "name": "30 Otakudesu",
       "description": "Anime Movie & Series Sub Indo dari Otakudesu (PixelDrain & KrakenFiles MP4).",
       "version": "1.0.0",
       "author": "Nuvio SubIndo",
@@ -619,7 +664,7 @@
     },
     {
       "id": "megaplay",
-      "name": "29 MegaPlay",
+      "name": "31 MegaPlay",
       "description": "Sub",
       "version": "1.8.1",
       "author": "izlelan",
@@ -633,7 +678,7 @@
     },
     {
       "id": "nyxora",
-      "name": "30 Nyxora.",
+      "name": "32 Nyxora.",
       "description": "Fojik • Up-to 2160p • Mainstream",
       "version": "1.1.0",
       "author": "Eclipsia",
